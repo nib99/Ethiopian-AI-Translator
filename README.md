@@ -1,0 +1,1 @@
+# Ethiopian-AI-Translator
